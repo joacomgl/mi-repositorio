@@ -5,13 +5,20 @@
   box-sizing: border-box;
 }
 
+html {
+  font-size: 100%;
+}
+
 /* === VARIABLES === */
 :root {
-  --color-primario: hsl(200, 70%, 50%);
-  --color-secundario: hsl(340, 70%, 50%);
+  --color-primario: hsl(220, 60%, 50%); /* color primario azul */
+  --color-primario-claro: hsl(220, 60%, 70%); /* color primario claro */
+  --color-primario-oscuro: hsl(220, 60%, 35%); /* color primario azul */
+  --color-secundario: hsl(0, 65%, 55%); /* color primario rojo */
   --color-fondo: hsl(0, 0%, 95%);
   --color-texto: hsl(0, 0%, 20%);
   --color-blanco: hsl(0, 0%, 100%);
+  --sombra: hsla(0, 0%, 0%, 0.2);
 }
 
 /* === BASE === */
@@ -63,12 +70,13 @@ body {
 /* Hover effect */
 .foto-tarjeta:hover {
   transform: scale(1.05);
-  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 5px 15px var(--sombra);
 }
 
 /* Imagen */
 .foto-tarjeta img {
   width: 100%;
+  object-fit: cover;
   display: block;
 }
 
@@ -84,7 +92,7 @@ body {
 
 .foto-descripcion {
   font-size: 0.9rem;
-  color: hsl(0, 0%, 40%);
+  color: var(--color-texto)
 }
 
 /* === FOOTER === */
